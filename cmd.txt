@@ -1,1 +1,8 @@
+py -3.11 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python --version
+python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pip uninstall -y opencv-python opencv-python-headless opencv-contrib-python opencv-contrib-python-headless
+.\.venv\Scripts\python.exe -m pip install --no-cache-dir "opencv-python==4.10.0.84"
+python mood_detector.py
