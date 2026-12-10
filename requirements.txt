@@ -1,0 +1,7 @@
+deepface>=0.0.93
+tf-keras>=2.16.0
+tensorflow>=2.16.0
+opencv-python==4.10.0.84
+requests>=2.31.0
+pyttsx3>=2.90
+pywin32>=306
